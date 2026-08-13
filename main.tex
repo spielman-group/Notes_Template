@@ -1,0 +1,88 @@
+\documentclass[aps,preprint,superscriptaddress,floatfix]{revtex4-1}
+%groupedaddress,
+\addtolength{\abovecaptionskip}{-0.1in}
+\addtolength{\belowcaptionskip}{-0.2in}
+
+\usepackage[utf8]{inputenc} %useful to type directly diacritic characters
+\usepackage{amssymb,amsmath}
+\usepackage{graphicx}
+\usepackage{braket}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage{physics}
+\usepackage{hyperref}
+\usepackage[normalem]{ulem}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    filecolor=blue,
+    urlcolor=blue
+}
+
+% MACROS
+% AMO abbreviations
+\def\lambdar{\lambda_{\rm R}}                           % raman lambda
+\def\lambdal{\lambda_L}                            		% lattice lambda
+\def\kr{k_{\rm R}}                            			% kr
+\def\kl{k_L}                            				% kL
+\def\Er{E_{\rm R}}                            			% kr
+\def\El{E_L}                            				% kL
+\def\Rb87{^{87}\mathrm{Rb}}                             % Rb 87
+\def\K40{^{40}\mathrm{K}}                    		    % K 40
+
+\def\ex{\mathbf{e}_x}
+\def\ey{\mathbf{e}_y}
+\def\ez{\mathbf{e}_z}
+
+% Edit marks
+\newcommand{\delete}[1]{\textcolor{red}{\sout{#1}}}
+\newcommand{\edit}[2][]{{\textcolor{green}{\sout{#1}}} {\textcolor{red}{#2}}}
+\newcommand{\ibs}[1]{{\color{orange}[Ian: #1]}}
+
+\begin{document}
+
+% Title of note
+\title{Scientific Note Title}
+\author{I.~B.~Spielman}
+\affiliation{Joint Quantum Institute, National Institute of Standards and Technology, and University of Maryland, Gaithersburg, Maryland, 20899, USA}
+\email{ian.spielman@nist.gov}
+\date{\today}
+
+\begin{abstract}
+State the purpose, principal conclusions, and validity range of this note.
+\end{abstract}
+
+\maketitle
+
+%----------------------------------------------------------------------------------------
+%	 Introduction
+%----------------------------------------------------------------------------------------
+
+Introduce the question, assumptions, notation, and reusable conclusions. Cite
+the relevant literature and provenance where appropriate~\cite{Spielman2004}.
+
+%----------------------------------------------------------------------------------------
+%	Fig1
+%----------------------------------------------------------------------------------------
+
+\begin{figure}[t]
+\includegraphics{Fig_Setup.pdf}
+\caption{Example figure generated from material in
+\texttt{Figure\_source\_files/Fig\_Setup}.}
+\label{Fig_Setup}
+\end{figure}
+
+%----------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%	 Discussion and Outlook
+%----------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%	 Provenance and acknowledgements, when needed
+%----------------------------------------------------------------------------------------
+\bibliography{main}
+
+\end{document}
